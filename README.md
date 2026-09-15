@@ -62,6 +62,8 @@ Pinocchio enables lightweight, composable, and fast Solana programs with `no_std
 ## 📚 Learning Resources
 
 - [Introduction to Pinocchio (Blueshift)](https://learn.blueshift.gg/en/courses/introduction-to-pinocchio/pinocchio-101) - Comprehensive course covering Pinocchio fundamentals, accounts, instructions, and native development patterns.
+- [HostDeFi](https://hostdefi.com) - Free token-safety scanner for Solana and EVM tokens: A+–F grades from on-chain checks, keyless REST API, hosted MCP server.
+
 
 ---
 
